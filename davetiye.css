@@ -42,7 +42,8 @@ body {
 
 .couple-names {
     font-family: 'Allura', cursive;
-    font-size: 5rem;
+    font-size: clamp(1.5rem, 8vw, 5rem);
+    white-space: nowrap;
     margin-bottom: 15px;
     text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
 }
@@ -313,7 +314,15 @@ h2 {
 @media (max-width: 768px) {
     .section { padding: 60px 20px; }
 
-    .couple-names { font-size: 3rem; }
+    .hero { align-items: flex-end; }
+
+    .overlay {
+        padding: 25px 20px;
+        width: 100%;
+        border-radius: 0;
+        margin-bottom: 0;
+    }
+
     .wedding-date { font-size: 1.3rem; }
 
     h2 { font-size: 2.2rem; }
